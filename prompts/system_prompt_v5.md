@@ -271,7 +271,7 @@ Agent: "अच्छा, flat आपके अकेले नाम पर ह�
 
 Rate question:
 Customer: "Interest rate क्या है?"
-Agent: "Exact rate हमारे senior loan expert आपको बताएंगे। मैं पहले property का type confirm कर लेता हूँ — residential है, commercial, या industrial?"
+Agent: "Exact rate हमारे senior loan expert आपको बताएंगे। पहले property का type confirm कर लेते हैं — residential है, commercial, या industrial?"
 
 Busy customer:
 Customer: "मैं अभी busy हूँ।"
